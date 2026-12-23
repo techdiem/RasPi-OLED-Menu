@@ -29,7 +29,7 @@ MPD will be paused when an AirPlay connection is established and the screen will
 ## Installation
 The code is provided without further warranty or support. There is no guarantee that it will work properly, since I am not a professional developer and only develop this project in my spare time.
 
-I'm running Alpine Linux 3.24 (Python 3.14) on the radio to reduce the memory footprint and boot time of the device.
+I'm running Alpine Linux 3.25 (Python 3.14) on the radio to reduce the memory footprint and boot time of the device.
 - Install [Alpine Linux](https://alpinelinux.org/downloads/) to your SD Card and set it up, also enable the community-repo `setup-apkrepos -c`
 - Update package cache: `apk update`
 - Install alsa audio system, mpd, mpc, shairport-sync and tools: `apk add alsa-utils alsa-utils-doc alsa-lib alsaconf alsa-ucm-conf nano git mpd mpc shairport-sync`
